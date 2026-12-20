@@ -2,7 +2,7 @@
 
 Learn Python from zero, then build an Expense Tracker: a web app with a dashboard, charts, reports and a SQLite database.
 
-1. **Watch the course here:** [Python Full Course for Beginners](https://youtu.be/lYh6sWzxJs0)
+1. **Watch the course here:** [Python Full Course for Beginners](https://youtu.be/c79OyHlmToU)
 2. **Get the project files here:**
    - [Project starter (ZIP)](https://github.com/ashucodinglab/python-full-course/raw/main/expense-tracker-starter.zip): the folder you need at the start of chapter 16
    - [Finished project (ZIP)](https://github.com/ashucodinglab/python-full-course/raw/main/expense-tracker-complete.zip): the complete Expense Tracker, to compare with your own
