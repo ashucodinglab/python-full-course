@@ -1,0 +1,8 @@
+/* Ready-made file: colours and spacing for the page */
+.stMainBlockContainer { padding-top: 2.5rem; padding-bottom: 2rem; max-width: 1200px; }
+.stMetric, .stColumn:has(.stVegaLiteChart) { background: #1a1b45; border: 1px solid #2c2d63; border-radius: 16px; padding: 1.1rem 1.3rem; }
+.stColumn:nth-child(2) .stMetric { background: linear-gradient(135deg, #123c44, #1a2a48); }
+.stColumn:nth-child(3) .stMetric { background: linear-gradient(135deg, #6a1fd0, #3d1a8f); }
+[data-testid="stMetricValue"] { font-weight: 700; }
+[data-testid="stSidebarNavLink"] { padding: .55rem .8rem; border-radius: 12px; }
+[data-testid="stSidebarNavLink"][aria-current="page"] { background: #8b3dff; }
